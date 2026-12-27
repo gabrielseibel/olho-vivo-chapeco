@@ -12,9 +12,14 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
-      - run: |
-          pip install -q playwright && python3 -m playwright install --with-deps chromium >/dev/null
-          python3 -u scripts/sonda_epublica2.py
+      - name: O servidor do e-Publica responde?
+        run: |
+          for i in 1 2 3 4 5 6; do
+            for u in rest/chapeco/public/menu rest/chapeco/public/user/attr/entidade/analytics; do
+              echo "$(date +%T) $u -> $(curl -s -m 30 -o /tmp/r -w '%{http_code}' "https://transparencia.e-publica.net/epublica-portal/$u") $(head -c 160 /tmp/r)"
+            done
+            sleep 20
+          done
       - name: Guardar
         run: |
           git config user.name "olho-vivo-bot"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
