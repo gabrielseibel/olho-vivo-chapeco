@@ -63,7 +63,8 @@ export function EmpresasPorContrato() {
       <div>
         <h1 id="empresas-contrato" className="text-[22px] font-extrabold tracking-[-0.01em]">Empresas com contrato</h1>
         <p className="mt-1 text-[15px] leading-snug text-suave">
-          {int(c.porEmpresa.length)} empresas e pessoas assinaram {int(c.qtd)} contratos com a prefeitura em {c.ano}, somando {brl(c.total)}.
+          {int(c.empresas)} empresas e pessoas assinaram {int(c.qtd)} contratos com a prefeitura em {c.ano}, somando {brl(c.total)}.
+          {c.empresas > c.porEmpresa.length ? ` Aqui, as ${c.porEmpresa.length} com mais valor em contrato.` : ''}
           Quanto cada uma recebeu de fato aparece quando a lista de gastos da prefeitura entrar no site.
         </p>
       </div>
@@ -77,13 +78,22 @@ export function EmpresasPorContrato() {
                 <span className="block text-[13px] text-suave">
                   {e.cnpj ? `CNPJ ${cnpjFmt(e.cnpj)}, ` : ''}{e.qtd} {e.qtd === 1 ? 'contrato' : 'contratos'}
                 </span>
+                {e.punicoes?.map((z, j) => (
+                  <span key={j} className={`mt-1 block text-[12.5px] leading-snug ${z.alcanca ? 'font-semibold text-alerta' : 'text-suave'}`}>
+                    No cadastro federal de punidas: {z.categoria.toLowerCase()}{z.orgao ? `, aplicada por ${z.orgao}` : ''}{z.inicio ? `, desde ${dataCurta(z.inicio)}` : ''}.
+                    {z.alcanca ? ' Vale também para esta prefeitura.' : ' Vale só para quem puniu.'}
+                  </span>
+                ))}
               </span>
               <span className="num shrink-0 text-[15px] font-bold">{brlCurto(e.valor)}</span>
             </li>
           ))}
         </ol>
       </Cartao>
-      <p className="px-1 text-[12.5px] leading-snug text-suave">Valores dos contratos na assinatura. Fonte: Portal Nacional de Contratações Públicas (PNCP).</p>
+      <p className="px-1 text-[12.5px] leading-snug text-suave">
+        Valores dos contratos na assinatura. Fontes: Portal Nacional de Contratações Públicas (PNCP); punições: CEIS e CNEP da
+        Controladoria-Geral da União. Estar no cadastro não quer dizer que o contrato é irregular.
+      </p>
     </section>
   );
 }

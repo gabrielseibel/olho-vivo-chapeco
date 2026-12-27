@@ -1,6 +1,8 @@
 // Contratos da prefeitura publicados no PNCP (scripts/pncp.py → ingest/cache/pncp/contratos-AAAA.json).
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { limparDescricao, nomeEmpresa } from './normalize';
+import { alcanca, orgaoLegivel } from './rules';
+import { lerSancoes } from './sancoes';
 
 export const DIR_PNCP = 'ingest/cache/pncp';
 
@@ -91,10 +93,13 @@ export function resumoContratosPncp(ano: number): ContratosPncp | null {
   const valor = (c: ContratoPncpRaw) => Math.round((c.valorGlobal ?? c.valorInicial ?? 0) * 100) / 100;
   const empresa = (c: ContratoPncpRaw) => (c.pf ? 'Pessoa física' : nomeEmpresa(c.nomeFornecedor ?? '') || 'Empresa não informada');
   const link = (c: ContratoPncpRaw) => `https://pncp.gov.br/app/contratos/${(c.controle ?? '').split('-')[0] || orgao}/${c.ano}/${c.sequencial}`;
-  const porEmpresa = new Map<string, { empresa: string; cnpj: string | null; valor: number; qtd: number }>();
+  const porEmpresa = new Map<string, ContratosPncp['porEmpresa'][number]>();
+  const sancoes = lerSancoes();
   for (const c of doAno) {
     const k = c.pf ? 'pf' : c.fornecedor;
-    const x = porEmpresa.get(k) ?? { empresa: empresa(c), cnpj: c.pf ? null : c.fornecedor, valor: 0, qtd: 0 };
+    const pun = c.pf ? undefined : sancoes.get(c.fornecedor)?.filter((z) => !z.fim || z.fim >= `${ano}-01-01`)
+      .map((z) => ({ categoria: z.categoria, orgao: orgaoLegivel(z.orgao), inicio: z.inicio, fim: z.fim, alcanca: alcanca(z) }));
+    const x = porEmpresa.get(k) ?? { empresa: empresa(c), cnpj: c.pf ? null : c.fornecedor, valor: 0, qtd: 0, ...(pun?.length ? { punicoes: pun } : {}) };
     x.valor = Math.round((x.valor + valor(c)) * 100) / 100;
     x.qtd++;
     porEmpresa.set(k, x);
@@ -102,6 +107,7 @@ export function resumoContratosPncp(ano: number): ContratosPncp | null {
   return {
     ano,
     qtd: doAno.length,
+    empresas: porEmpresa.size,
     total: Math.round(doAno.reduce((t, c) => t + valor(c), 0) * 100) / 100,
     maiores: [...doAno].sort((a, b) => valor(b) - valor(a)).slice(0, 30).map((c) => ({
       empresa: empresa(c), cnpj: c.pf ? null : c.fornecedor, objeto: limparDescricao(c.objeto ?? '').slice(0, 220),
@@ -114,7 +120,8 @@ export function resumoContratosPncp(ano: number): ContratosPncp | null {
 export interface ContratosPncp {
   ano: number;
   qtd: number;
+  empresas: number;
   total: number;
   maiores: { empresa: string; cnpj: string | null; objeto: string; valor: number; assinatura: string | null; fim: string | null; link: string }[];
-  porEmpresa: { empresa: string; cnpj: string | null; valor: number; qtd: number }[];
+  porEmpresa: { empresa: string; cnpj: string | null; valor: number; qtd: number; punicoes?: { categoria: string; orgao: string; inicio: string | null; fim: string | null; alcanca: boolean }[] }[];
 }

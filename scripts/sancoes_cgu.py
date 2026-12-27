@@ -70,6 +70,12 @@ def cnpjs_do_site():
     for f in Path('public/dados').glob('*/extrato.json'):
         for m in CNPJ.finditer(f.read_text()):
             achados.add(''.join(m.groups()))
+    # empresas com contrato publicado no PNCP (scripts/pncp.py), mesmo sem a lista de gastos
+    for f in Path('ingest/cache/pncp').glob('contratos-*.json'):
+        for c in json.loads(f.read_text()).get('contratos', []):
+            d = re.sub(r'\D', '', c.get('fornecedor') or '')
+            if len(d) == 14:
+                achados.add(d)
     return achados
 
 

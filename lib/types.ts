@@ -442,7 +442,9 @@ export interface Anos { padrao: number; anos: InfoAno[] }
 export interface ContratosPncp {
   ano: number;
   qtd: number;
+  /** quantas empresas e pessoas diferentes (a lista porEmpresa traz só as 100 maiores) */
+  empresas: number;
   total: number;
   maiores: { empresa: string; cnpj: string | null; objeto: string; valor: number; assinatura: string | null; fim: string | null; link: string }[];
-  porEmpresa: { empresa: string; cnpj: string | null; valor: number; qtd: number }[];
+  porEmpresa: { empresa: string; cnpj: string | null; valor: number; qtd: number; punicoes?: { categoria: string; orgao: string; inicio: string | null; fim: string | null; alcanca: boolean }[] }[];
 }
