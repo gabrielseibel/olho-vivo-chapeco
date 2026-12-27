@@ -65,7 +65,7 @@ export function EmpresasPorContrato() {
         <p className="mt-1 text-[15px] leading-snug text-suave">
           {int(c.empresas)} empresas e pessoas assinaram {int(c.qtd)} contratos com a prefeitura em {c.ano}, somando {brl(c.total)}.
           {c.empresas > c.porEmpresa.length ? ` Aqui, as ${c.porEmpresa.length} com mais valor em contrato.` : ''}
-          Quanto cada uma recebeu de fato aparece quando a lista de gastos da prefeitura entrar no site.
+          {' '}Quanto cada uma recebeu de fato aparece quando a lista de gastos da prefeitura entrar no site.
         </p>
       </div>
       <Cartao as="div">
