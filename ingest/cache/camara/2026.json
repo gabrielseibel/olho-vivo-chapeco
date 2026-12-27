@@ -1,0 +1,399 @@
+{
+ "versao": 1,
+ "ano": 2026,
+ "fonte": "Câmara dos Deputados (dados abertos: deputados e votações do Plenário) e Senado Federal (senadores em exercício)",
+ "baixadoEm": "2026-12-27",
+ "votacoesPlenario": 174,
+ "parlamentares": {
+  "ANA PAULA LIMA": {
+   "cargo": "deputado",
+   "id": 220556,
+   "nome": "Ana Paula Lima",
+   "partido": "PT",
+   "uf": "SC",
+   "votou": 157,
+   "ultimos": [
+    {
+     "data": "2026-12-17",
+     "voto": "Sim",
+     "votacao": "Mantido o texto. Sim: 221; Não: 129; Abstenção: 3; Total: 353.",
+     "proposicao": "REQ 3315/2015: Requer a apensação, nos termos do art. 142 e 143 do Regimento Interno, das proposições relacionadas neste requerimento, ao PL 2.741 de 2003."
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovada a Preferência. Sim: 245; Não: 206; Abstenção: 2; Total: 453.",
+     "proposicao": "REQ 4288/2026: Requer regime de urgência para apreciação do PL nº 3.716/2026."
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovado o Substitutivo do Senado Federal ao Projeto de Lei nº 2.720, de 2023, exceto a parte em que suprime parcialmente o artigo primeiro do texto aprovado pela Câmara. Sim: 410; Não: 19; Abstenção: 7; Total: 436.",
+     "proposicao": "REQ 1890/2023: Requer, nos termos do artigo 155 do Regimento Interno da Câmara dos Deputados, que seja incluído automaticamente na Ordem do Dia o Projeto de Lei nº 2720/2023, que tipifica os crimes de discriminação contra pessoas…"
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Não",
+     "votacao": "Aprovada a Emenda do Senado Federal ao Projeto de Lei nº 6.461, de 2019. Sim: 243; Não: 155; Total: 398.",
+     "proposicao": "REQ 2588/2021: Requer a retirada de assinatura de coautoria do Projeto de Lei N° 6461/2019 - Institui o Estatuto do Aprendiz e dá outras providências."
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Não",
+     "votacao": "Rejeitado o Requerimento. Sim: 79; Não: 240; Total: 319.",
+     "proposicao": "REQ 2588/2021: Requer a retirada de assinatura de coautoria do Projeto de Lei N° 6461/2019 - Institui o Estatuto do Aprendiz e dá outras providências."
+    }
+   ]
+  },
+  "CARLOS CHIODINI": {
+   "cargo": "deputado",
+   "id": 204361,
+   "nome": "Carlos Chiodini",
+   "partido": "MDB",
+   "uf": "SC",
+   "votou": 115,
+   "ultimos": [
+    {
+     "data": "2026-12-17",
+     "voto": "Sim",
+     "votacao": "Mantido o texto. Sim: 221; Não: 129; Abstenção: 3; Total: 353.",
+     "proposicao": "REQ 3315/2015: Requer a apensação, nos termos do art. 142 e 143 do Regimento Interno, das proposições relacionadas neste requerimento, ao PL 2.741 de 2003."
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Não",
+     "votacao": "Aprovada a Preferência. Sim: 245; Não: 206; Abstenção: 2; Total: 453.",
+     "proposicao": "REQ 4288/2026: Requer regime de urgência para apreciação do PL nº 3.716/2026."
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovado o Substitutivo do Senado Federal ao Projeto de Lei nº 2.720, de 2023, exceto a parte em que suprime parcialmente o artigo primeiro do texto aprovado pela Câmara. Sim: 410; Não: 19; Abstenção: 7; Total: 436.",
+     "proposicao": "REQ 1890/2023: Requer, nos termos do artigo 155 do Regimento Interno da Câmara dos Deputados, que seja incluído automaticamente na Ordem do Dia o Projeto de Lei nº 2720/2023, que tipifica os crimes de discriminação contra pessoas…"
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 298; Não: 154; Abstenção: 2; Total: 454.",
+     "proposicao": "RPD 1/: Requerimento de Votação Nominal - REQ 4689/2026"
+    },
+    {
+     "data": "2026-12-15",
+     "voto": "Sim",
+     "votacao": "Aprovado o Requerimento. Sim: 252; Não: 167; Abstenção: 2; Total: 421.",
+     "proposicao": "REQ 2399/2026: Requer, nos termos do artigo 155 do Regimento Interno, tramitação sob o regime de urgência do Projeto de Lei nº 1.893, de 2026."
+    }
+   ]
+  },
+  "CAROLINE DE TONI": {
+   "cargo": "deputado",
+   "id": 204369,
+   "nome": "Caroline de Toni",
+   "partido": "PL",
+   "uf": "SC",
+   "votou": 104,
+   "ultimos": [
+    {
+     "data": "2026-12-21",
+     "voto": "Sim",
+     "votacao": "Mantido o texto. Sim: 400; Não: 13; Abstenção: 1; Total: 414.",
+     "proposicao": "REQ 2994/2026: Requer a urgência para a apreciação do PLP nº 226/2025"
+    },
+    {
+     "data": "2026-12-21",
+     "voto": "Sim",
+     "votacao": "Aprovado o Substitutivo ao Projeto de Lei Complementar nº 226, de 2025, adotado pelo relator da Comissão de Saúde, ressalvado o destaque. Sim: 385; Não: 6; Abstenção: 1; Total: 392.",
+     "proposicao": "REQ 2994/2026: Requer a urgência para a apreciação do PLP nº 226/2025"
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovada a Preferência. Sim: 245; Não: 206; Abstenção: 2; Total: 453.",
+     "proposicao": "REQ 4288/2026: Requer regime de urgência para apreciação do PL nº 3.716/2026."
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovada a Emenda do Senado Federal ao Projeto de Lei nº 6.461, de 2019. Sim: 243; Não: 155; Total: 398.",
+     "proposicao": "REQ 2588/2021: Requer a retirada de assinatura de coautoria do Projeto de Lei N° 6461/2019 - Institui o Estatuto do Aprendiz e dá outras providências."
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Sim",
+     "votacao": "Rejeitado o Requerimento. Sim: 79; Não: 240; Total: 319.",
+     "proposicao": "REQ 2588/2021: Requer a retirada de assinatura de coautoria do Projeto de Lei N° 6461/2019 - Institui o Estatuto do Aprendiz e dá outras providências."
+    }
+   ]
+  },
+  "CORONEL ARMANDO": {
+   "cargo": "deputado",
+   "id": 204376,
+   "nome": "Coronel Armando",
+   "partido": "PL",
+   "uf": "SC",
+   "votou": 0,
+   "ultimos": []
+  },
+  "ESPERIDIAO AMIN": {
+   "cargo": "senador",
+   "id": "22",
+   "nome": "Esperidião Amin",
+   "partido": "PP",
+   "uf": "SC"
+  },
+  "FABIO SCHIOCHET": {
+   "cargo": "deputado",
+   "id": 204368,
+   "nome": "Fabio Schiochet",
+   "partido": "UNIÃO",
+   "uf": "SC",
+   "votou": 168,
+   "ultimos": [
+    {
+     "data": "2026-12-21",
+     "voto": "Sim",
+     "votacao": "Mantido o texto. Sim: 400; Não: 13; Abstenção: 1; Total: 414.",
+     "proposicao": "REQ 2994/2026: Requer a urgência para a apreciação do PLP nº 226/2025"
+    },
+    {
+     "data": "2026-12-21",
+     "voto": "Sim",
+     "votacao": "Aprovado o Substitutivo ao Projeto de Lei Complementar nº 226, de 2025, adotado pelo relator da Comissão de Saúde, ressalvado o destaque. Sim: 385; Não: 6; Abstenção: 1; Total: 392.",
+     "proposicao": "REQ 2994/2026: Requer a urgência para a apreciação do PLP nº 226/2025"
+    },
+    {
+     "data": "2026-12-17",
+     "voto": "Sim",
+     "votacao": "Mantido o texto. Sim: 221; Não: 129; Abstenção: 3; Total: 353.",
+     "proposicao": "REQ 3315/2015: Requer a apensação, nos termos do art. 142 e 143 do Regimento Interno, das proposições relacionadas neste requerimento, ao PL 2.741 de 2003."
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Não",
+     "votacao": "Aprovada a Preferência. Sim: 245; Não: 206; Abstenção: 2; Total: 453.",
+     "proposicao": "REQ 4288/2026: Requer regime de urgência para apreciação do PL nº 3.716/2026."
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovado o Substitutivo do Senado Federal ao Projeto de Lei nº 2.720, de 2023, exceto a parte em que suprime parcialmente o artigo primeiro do texto aprovado pela Câmara. Sim: 410; Não: 19; Abstenção: 7; Total: 436.",
+     "proposicao": "REQ 1890/2023: Requer, nos termos do artigo 155 do Regimento Interno da Câmara dos Deputados, que seja incluído automaticamente na Ordem do Dia o Projeto de Lei nº 2720/2023, que tipifica os crimes de discriminação contra pessoas…"
+    }
+   ]
+  },
+  "GILSON MARQUES": {
+   "cargo": "deputado",
+   "id": 204365,
+   "nome": "Gilson Marques",
+   "partido": "NOVO",
+   "uf": "SC",
+   "votou": 172,
+   "ultimos": [
+    {
+     "data": "2026-12-21",
+     "voto": "Não",
+     "votacao": "Mantido o texto. Sim: 400; Não: 13; Abstenção: 1; Total: 414.",
+     "proposicao": "REQ 2994/2026: Requer a urgência para a apreciação do PLP nº 226/2025"
+    },
+    {
+     "data": "2026-12-21",
+     "voto": "Não",
+     "votacao": "Aprovado o Substitutivo ao Projeto de Lei Complementar nº 226, de 2025, adotado pelo relator da Comissão de Saúde, ressalvado o destaque. Sim: 385; Não: 6; Abstenção: 1; Total: 392.",
+     "proposicao": "REQ 2994/2026: Requer a urgência para a apreciação do PLP nº 226/2025"
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Sim",
+     "votacao": "Mantido o texto. Sim: 221; Não: 129; Abstenção: 3; Total: 353.",
+     "proposicao": "REQ 3315/2015: Requer a apensação, nos termos do art. 142 e 143 do Regimento Interno, das proposições relacionadas neste requerimento, ao PL 2.741 de 2003."
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovada a Preferência. Sim: 245; Não: 206; Abstenção: 2; Total: 453.",
+     "proposicao": "REQ 4288/2026: Requer regime de urgência para apreciação do PL nº 3.716/2026."
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Obstrução",
+     "votacao": "Aprovado o Substitutivo do Senado Federal ao Projeto de Lei nº 2.720, de 2023, exceto a parte em que suprime parcialmente o artigo primeiro do texto aprovado pela Câmara. Sim: 410; Não: 19; Abstenção: 7; Total: 436.",
+     "proposicao": "REQ 1890/2023: Requer, nos termos do artigo 155 do Regimento Interno da Câmara dos Deputados, que seja incluído automaticamente na Ordem do Dia o Projeto de Lei nº 2720/2023, que tipifica os crimes de discriminação contra pessoas…"
+    }
+   ]
+  },
+  "ISMAEL": {
+   "cargo": "deputado",
+   "id": 98615,
+   "nome": "Ismael",
+   "partido": "PSD",
+   "uf": "SC",
+   "votou": 140,
+   "ultimos": [
+    {
+     "data": "2026-12-21",
+     "voto": "Sim",
+     "votacao": "Mantido o texto. Sim: 400; Não: 13; Abstenção: 1; Total: 414.",
+     "proposicao": "REQ 2994/2026: Requer a urgência para a apreciação do PLP nº 226/2025"
+    },
+    {
+     "data": "2026-12-21",
+     "voto": "Sim",
+     "votacao": "Aprovado o Substitutivo ao Projeto de Lei Complementar nº 226, de 2025, adotado pelo relator da Comissão de Saúde, ressalvado o destaque. Sim: 385; Não: 6; Abstenção: 1; Total: 392.",
+     "proposicao": "REQ 2994/2026: Requer a urgência para a apreciação do PLP nº 226/2025"
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Não",
+     "votacao": "Aprovada a Preferência. Sim: 245; Não: 206; Abstenção: 2; Total: 453.",
+     "proposicao": "REQ 4288/2026: Requer regime de urgência para apreciação do PL nº 3.716/2026."
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovado o Substitutivo do Senado Federal ao Projeto de Lei nº 2.720, de 2023, exceto a parte em que suprime parcialmente o artigo primeiro do texto aprovado pela Câmara. Sim: 410; Não: 19; Abstenção: 7; Total: 436.",
+     "proposicao": "REQ 1890/2023: Requer, nos termos do artigo 155 do Regimento Interno da Câmara dos Deputados, que seja incluído automaticamente na Ordem do Dia o Projeto de Lei nº 2720/2023, que tipifica os crimes de discriminação contra pessoas…"
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Não",
+     "votacao": "Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 298; Não: 154; Abstenção: 2; Total: 454.",
+     "proposicao": "RPD 1/: Requerimento de Votação Nominal - REQ 4689/2026"
+    }
+   ]
+  },
+  "IVETE DA SILVEIRA": {
+   "cargo": "senador",
+   "id": "6010",
+   "nome": "Ivete da Silveira",
+   "partido": "MDB",
+   "uf": "SC"
+  },
+  "JORGE SEIF": {
+   "cargo": "senador",
+   "id": "6342",
+   "nome": "Jorge Seif",
+   "partido": "PL",
+   "uf": "SC"
+  },
+  "JULIA ZANATTA": {
+   "cargo": "deputado",
+   "id": 220559,
+   "nome": "Julia Zanatta",
+   "partido": "PL",
+   "uf": "SC",
+   "votou": 154,
+   "ultimos": [
+    {
+     "data": "2026-12-17",
+     "voto": "Sim",
+     "votacao": "Mantido o texto. Sim: 221; Não: 129; Abstenção: 3; Total: 353.",
+     "proposicao": "REQ 3315/2015: Requer a apensação, nos termos do art. 142 e 143 do Regimento Interno, das proposições relacionadas neste requerimento, ao PL 2.741 de 2003."
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovada a Emenda do Senado Federal ao Projeto de Lei nº 6.461, de 2019. Sim: 243; Não: 155; Total: 398.",
+     "proposicao": "REQ 2588/2021: Requer a retirada de assinatura de coautoria do Projeto de Lei N° 6461/2019 - Institui o Estatuto do Aprendiz e dá outras providências."
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Sim",
+     "votacao": "Rejeitado o Requerimento. Sim: 79; Não: 240; Total: 319.",
+     "proposicao": "REQ 2588/2021: Requer a retirada de assinatura de coautoria do Projeto de Lei N° 6461/2019 - Institui o Estatuto do Aprendiz e dá outras providências."
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Não",
+     "votacao": "Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 298; Não: 154; Abstenção: 2; Total: 454.",
+     "proposicao": "RPD 1/: Requerimento de Votação Nominal - REQ 4689/2026"
+    },
+    {
+     "data": "2026-12-15",
+     "voto": "Sim",
+     "votacao": "Aprovado o Requerimento. Sim: 252; Não: 167; Abstenção: 2; Total: 421.",
+     "proposicao": "REQ 2399/2026: Requer, nos termos do artigo 155 do Regimento Interno, tramitação sob o regime de urgência do Projeto de Lei nº 1.893, de 2026."
+    }
+   ]
+  },
+  "MARCON": {
+   "cargo": "deputado",
+   "id": 160535,
+   "nome": "Marcon",
+   "partido": "PT",
+   "uf": "RS",
+   "votou": 155,
+   "ultimos": [
+    {
+     "data": "2026-12-21",
+     "voto": "Sim",
+     "votacao": "Mantido o texto. Sim: 400; Não: 13; Abstenção: 1; Total: 414.",
+     "proposicao": "REQ 2994/2026: Requer a urgência para a apreciação do PLP nº 226/2025"
+    },
+    {
+     "data": "2026-12-21",
+     "voto": "Sim",
+     "votacao": "Aprovado o Substitutivo ao Projeto de Lei Complementar nº 226, de 2025, adotado pelo relator da Comissão de Saúde, ressalvado o destaque. Sim: 385; Não: 6; Abstenção: 1; Total: 392.",
+     "proposicao": "REQ 2994/2026: Requer a urgência para a apreciação do PLP nº 226/2025"
+    },
+    {
+     "data": "2026-12-17",
+     "voto": "Não",
+     "votacao": "Mantido o texto. Sim: 221; Não: 129; Abstenção: 3; Total: 353.",
+     "proposicao": "REQ 3315/2015: Requer a apensação, nos termos do art. 142 e 143 do Regimento Interno, das proposições relacionadas neste requerimento, ao PL 2.741 de 2003."
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovada a Preferência. Sim: 245; Não: 206; Abstenção: 2; Total: 453.",
+     "proposicao": "REQ 4288/2026: Requer regime de urgência para apreciação do PL nº 3.716/2026."
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovado o Substitutivo do Senado Federal ao Projeto de Lei nº 2.720, de 2023, exceto a parte em que suprime parcialmente o artigo primeiro do texto aprovado pela Câmara. Sim: 410; Não: 19; Abstenção: 7; Total: 436.",
+     "proposicao": "REQ 1890/2023: Requer, nos termos do artigo 155 do Regimento Interno da Câmara dos Deputados, que seja incluído automaticamente na Ordem do Dia o Projeto de Lei nº 2720/2023, que tipifica os crimes de discriminação contra pessoas…"
+    }
+   ]
+  },
+  "PEDRO UCZAI": {
+   "cargo": "deputado",
+   "id": 160604,
+   "nome": "Pedro Uczai",
+   "partido": "PT",
+   "uf": "SC",
+   "votou": 152,
+   "ultimos": [
+    {
+     "data": "2026-12-21",
+     "voto": "Sim",
+     "votacao": "Mantido o texto. Sim: 400; Não: 13; Abstenção: 1; Total: 414.",
+     "proposicao": "REQ 2994/2026: Requer a urgência para a apreciação do PLP nº 226/2025"
+    },
+    {
+     "data": "2026-12-21",
+     "voto": "Sim",
+     "votacao": "Aprovado o Substitutivo ao Projeto de Lei Complementar nº 226, de 2025, adotado pelo relator da Comissão de Saúde, ressalvado o destaque. Sim: 385; Não: 6; Abstenção: 1; Total: 392.",
+     "proposicao": "REQ 2994/2026: Requer a urgência para a apreciação do PLP nº 226/2025"
+    },
+    {
+     "data": "2026-12-17",
+     "voto": "Sim",
+     "votacao": "Mantido o texto. Sim: 221; Não: 129; Abstenção: 3; Total: 353.",
+     "proposicao": "REQ 3315/2015: Requer a apensação, nos termos do art. 142 e 143 do Regimento Interno, das proposições relacionadas neste requerimento, ao PL 2.741 de 2003."
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovada a Preferência. Sim: 245; Não: 206; Abstenção: 2; Total: 453.",
+     "proposicao": "REQ 4288/2026: Requer regime de urgência para apreciação do PL nº 3.716/2026."
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovado o Substitutivo do Senado Federal ao Projeto de Lei nº 2.720, de 2023, exceto a parte em que suprime parcialmente o artigo primeiro do texto aprovado pela Câmara. Sim: 410; Não: 19; Abstenção: 7; Total: 436.",
+     "proposicao": "REQ 1890/2023: Requer, nos termos do artigo 155 do Regimento Interno da Câmara dos Deputados, que seja incluído automaticamente na Ordem do Dia o Projeto de Lei nº 2720/2023, que tipifica os crimes de discriminação contra pessoas…"
+    }
+   ]
+  }
+ }
+}
